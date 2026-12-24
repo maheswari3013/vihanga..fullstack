@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+</head>
+<body>
+    <form method="post">
+        
+        <table >
+            
+            <tr>
+                <th><h3>1.Personal Information: </h3></th>
+            </tr>  
+            <tr>
+                <td>First Name:</td>
+                <td ><input type="text" name="first_name" id="first_name" placeholder="Enter your First Name" value="" required></td>
+            </tr>
+            <tr>
+                <td>Last Name:</td>
+                <td ><input type="text" name="last_name" id="last_name" placeholder="Enter your Last Name" value=""  required></td>
+            </tr>
+            <tr>
+                <td>Date of Birth:</td>
+                <td ><input type="date" name="birth" id="birth" required></td>
+            </tr>
+            <tr>
+                <td ><label for="gender">Gender:</label><br></td>
+                <td><label for="male"><input type="radio" id="male" name="gender" value="male">Male</label>
+                <label for="female"><input type="radio" id="female" name="gender" value="female">Female</label>
+                <label for="other"><input type="radio" id="other" name="gender" value="other">Other</label>
+                </td>
+            </tr>
+            <tr>
+                <td><label for="aadhaar">Aadhaar Number:</label></td>
+                <td><input type="number" max="12" id="aadhaar" name="aadhaar" value="" placeholder="Enter your Aadhaar Number" required></td>
+            </tr>
+            <tr>
+                <td><label for="image">Student Photograph:</label></td>
+                <td><input type="file" name="image" id="image" accept="image/jpeg"  required>
+                </td>
+            </tr>
+       
+            
+       
+            <tr>
+                <th><h3 >2.Parent Information</h3></th>
+            </tr>
+            <tr> 
+                <td><label for="fname">Father's Name:</label></td>
+                <td><input type="text" name="fname" id="fname" placeholder="Enter your Father's Name" value=""  required></td>
+            </tr>
+            <tr>
+                <td><label for="mname">Mother's Name:</label></td>
+                <td><input type="text" name="mname" id="mname" placeholder="Enter your Mother's Name" value="" required></td>
+            </tr>
+            <tr>
+
+                </tr><td><label for="focc">Father's Occupation:</label></td>
+                <td><input type="text" name="focc" id="focc"  value="" required></td>
+            </tr>
+            <tr>
+                <td><label for="mocc">Mother's Occupation:</label></td>
+                <td><input type="text" name="mocc" id="mocc" value="" required></td>
+            </tr>
+            <tr>
+                <td><label for="phn">Parent/Guardian Contact Number:</label></td>
+                <td><input type="tel" name="phn" id="phn" placeholder="Enter Contact Number" max="10" value="" required></td>
+            </tr>
+            <tr>
+                <td><label for="income">Annual Family Income (Optional):</label></td>
+                <td><input type="number" name="income" id="income" placeholder="Enter Income" value=""></td>
+            </tr>
+        
+        
+        
+            <tr>
+                <th><h3>3.Contact Information</h3></th>
+            </tr>
+            <tr>
+                <td><label for="smn">Student Mobile Number:</label></td>
+                <td><input type="tel" name="smn" id="smn" placeholder="Enter Contact Number" max="10" value="" required></td>
+            </tr>
+            <tr>
+                <td><label for="email">Email Address:</label></td>
+                <td><input type="email" name="email" id="email" placeholder="Enter your Email" value="" required></td>
+            </tr>
+            <tr>
+                <td><label for="address">Full Address:
+                <td> <textarea rows="3" cols="20" placeholder="Enter your full Address"></textarea></td>
+                </label></td>
+            </tr>
+            <tr>
+                <td><label for="state">State:</label></td>
+                <td><select id="state" value="">
+                    <option id="state" value="">Select state</option>
+                    <option id="state" value="">AP</option>
+                    <option id="state" value="">HYD</option>
+                </select></td>
+            </tr>
+            <tr>
+                <td><label for="district">District:</label></td>
+                <td><input type="text" name="district" id="district" placeholder="Enter District" value="" required></td>
+            </tr>
+            <tr>
+                <td><label for="mandal">Mandal:</label></td>
+                <td><input type="text" name="mandal" id="mandal" placeholder="Enter Mandal" value="" required></td>
+            </tr>
+            <tr>
+                <td><label for="town">Village / Town:</label></td>
+                <td><select id=vt value="">
+                    <option id="vt" value="">Village</option>
+                    <option id="vt" value="">Town</option>
+                </select></td>
+            </tr>
+            <tr>
+                <td><label for="pin">PIN Code:</label></td>
+                <td><input type="number" id="pin" name="pin" minlength="6" maxlength="6" placeholder="Enter your PIN Code" value="" required></td>
+            </tr>
+        
+       
+        
+            <tr>
+                 <th><h3 >4.Admission Details</h3></th>
+            </tr>
+            <tr>
+                <td><label for="admission">Admission Type:</label></td>
+                <td><select name="admission" id="admission" required>
+                <option value="convener">Convener</option>
+                <option value="management">Management</option></select></td>
+            </tr>
+            <tr>
+                <td><label for="branch">Branch Opted For:</label></td>
+                <td><input type="text" name="branch" id="branch" placeholder="Enter Branch Opted For" value="" required></td>
+            </tr>
+            <tr>
+                <td><label for="branch2">Second Branch Preference (Optional):</label></td>
+                <td><input type="text" name="branch2" id="branch2" placeholder="Enter Second Branch Preference" value=""></td>
+            </tr>
+            <tr>
+                <td><label for="year">Academic Year:</label></td>
+                <td><input type="number" id="year" name="year" minlength="4" maxlength="4" placeholder="Enter Academic Year" value="" required></td>
+            </tr>
+        
+        
+        
+            <tr>
+                <th><h3>5.Declaration</h3></th>
+            </tr> 
+            <tr>   
+                <td><label for="declaration">Student Declaration: </label></td>
+                <td><textarea rows="3" cols="30" value=""></textarea></td>
+            </tr>
+            <tr>
+                <td><label for="consent">Parent/Guardian Consent:</label></td>
+                <td><input type="radio" name="parent" id="consent" value="">Parent
+                    <input type="radio" name="guardian" id="consent" value="">guardian
+                </td>
+            </tr>
+            <tr>
+                <td><label for="date">Date of Application:</label></td>
+                <td><input type="date" name="date" id="date" required></td>
+            </tr><br><br>
+            <tr>
+                <td><input type="submit" name="login" id="login" value="Submit"></td>
+            </tr>
+        </table>
+    </form>
+</body>
+</html>
